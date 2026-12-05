@@ -90,7 +90,7 @@ class ToolRunner:
                 output_summary=repr(output)[:500],
             )
             return InvocationResult(tool_name=name, output=output, trace=[record])
-        except Exception as exc:  # surfaced as data rather than hidden
+        except Exception as exc:  # noqa: BLE001 - tool failures must be returned in the invocation result
             record = ToolCallRecord(
                 tool_name=name,
                 arguments=dict(arguments),
