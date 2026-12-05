@@ -9,7 +9,7 @@ description = "A small, auditable, provider-neutral tool runner for agentic AI l
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Nalin Nishant", email = "maintainers@users.noreply.github.com" }]
+authors = [{ name = "Nalin Nishant" }]
 keywords = ["agentic-ai", "llm", "tool-calling", "responsible-ai", "python"]
 classifiers = [
   "Development Status :: 3 - Alpha",
